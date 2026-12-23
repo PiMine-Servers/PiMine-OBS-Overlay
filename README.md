@@ -18,7 +18,7 @@ All files are automatically generated and updated inside `Gorilla Tag/PiMineOBS/
 
 ## Safety & Transparency
 * **100% Read-Only:** This mod only reads Photon room properties and writes local `.txt` files.
-* **No Gameplay Changes:** It does **not** reference `Assembly-CSharp.dll` or `UnityEngine.PhysicsModule.dll`, and contains zero movement, cosmetic, or network-modifying code.
+* **No Gameplay Changes:** It does **not** contain any movement, cosmetic, or network-modifying code.
 
 ## Installation
 1. Make sure you have **BepInEx** installed for Gorilla Tag.
